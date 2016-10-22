@@ -10,7 +10,7 @@ pre_auth_code	       获取用户授权用的code
 
 2.申请完第三平台后，微信服务器会推送 ticket格式如下
 
-***
+```xml
 <xml>
 <AppId> </AppId>
 <CreateTime>1413192605 </CreateTime>
